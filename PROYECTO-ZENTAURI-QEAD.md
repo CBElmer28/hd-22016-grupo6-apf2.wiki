@@ -61,6 +61,7 @@ husky_
 ├───package.json
 ├───README.md
 └───vite.config.js
+```
 ---
 
 ## ✅ Funcionalidades
