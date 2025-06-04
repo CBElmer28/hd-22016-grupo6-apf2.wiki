@@ -15,13 +15,15 @@ ZentauriQead es una aplicación web desarrollada en React que permite a los usua
 ---
 
 ## 📁 Estructura del Proyecto
+
+```plaintext
 /src
-├── assets/ # Imágenes y recursos
-├── components/ # Componentes reutilizables (Navbar, CardAuto, Footer)
-├── pages/ # Páginas principales (Home, Catalogo, AutoDetalle, Contacto)
-├── services/ # Servicios y lógica de datos/API
-├── App.jsx # Componente principal
-└── main.jsx # Punto de entrada
+ ├── assets/           # Imágenes y recursos
+ ├── components/       # Componentes reutilizables (Navbar, CardAuto, Footer)
+ ├── pages/            # Páginas principales (Home, Catalogo, AutoDetalle, Contacto)
+ ├── services/         # Servicios y lógica de datos/API
+ ├── App.jsx           # Componente principal
+ └── main.jsx          # Punto de entrada
 
 ---
 
