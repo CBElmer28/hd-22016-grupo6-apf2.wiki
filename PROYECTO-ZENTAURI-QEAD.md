@@ -17,13 +17,51 @@ ZentauriQead es una aplicación web desarrollada en React que permite a los usua
 ## 📁 Estructura del Proyecto
 
 ```plaintext
-/src
- ├── assets/           # Imágenes y recursos
- ├── components/       # Componentes reutilizables (Navbar, CardAuto, Footer)
- ├── pages/            # Páginas principales (Home, Catalogo, AutoDetalle, Contacto)
- ├── services/         # Servicios y lógica de datos/API
- ├── App.jsx           # Componente principal
- └── main.jsx          # Punto de entrada
+husky_
+├── node_modules/
+public/
+└── vite.svg
+src/
+├── assets/
+│ ├── modelos/
+│ ├── aplicaciones.png
+│ ├── carga.jpg
+│ ├── Connect.png
+│ ├── ExtrasDigitales.png
+│ ├── logo.JPG
+│ ├── logo2.png
+│ ├── modelocompra.jpg
+│ ├── Servicio1.jpg
+│ ├── Servicio2.jpg
+│ ├── Servicio3.jpg
+│ ├── Servicio4.jpg
+│ └── Servicios.mp4
+├── components/
+│ ├── General/
+│ │ ├── Footer.jsx
+│ │ └── Navbar.jsx
+│ └── Servicios/
+│ ├── CompraServicios.jsx
+│ ├── Modelos.jsx
+│ ├── PrincipalServicio.jsx
+│ └── SobreNosotros.jsx
+├── css/
+│ ├── Footer.css
+│ └── Navbar.css
+├── App.jsx
+├── index.css
+└── main.jsx
+.eslintrc.js
+.gitignore
+.prettierignore
+.prettierrc.json
+commitInt.config.js
+eslint.config.js
+index.html
+package-lock.json
+package.json
+README.md
+vite.config.js
 
 ---
 
