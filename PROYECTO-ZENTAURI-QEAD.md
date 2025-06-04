@@ -16,3 +16,24 @@ ZentauriQead es una aplicación web desarrollada en React que permite a los usua
 
 ## 📁 Estructura del Proyecto
 
+---
+
+## ✅ Funcionalidades
+
+- Visualización de catálogo de vehículos
+- Filtro por marca, modelo, año y precio
+- Vista detallada de cada auto
+- Formulario de contacto o reserva
+- Diseño responsive
+- (En desarrollo) Login y panel administrativo
+
+---
+
+## ⚙️ Instalación
+
+1. Clona el repositorio:
+
+```bash
+git clone https://github.com/tu-usuario/AutoSmart.git
+cd AutoSmart
+
