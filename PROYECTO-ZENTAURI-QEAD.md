@@ -22,6 +22,7 @@ ZentauriQead es una aplicación web desarrollada en React que permite a los usua
 ├── services/ # Servicios y lógica de datos/API
 ├── App.jsx # Componente principal
 └── main.jsx # Punto de entrada
+
 ---
 
 ## ✅ Funcionalidades
