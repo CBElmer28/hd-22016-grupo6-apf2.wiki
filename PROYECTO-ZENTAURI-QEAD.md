@@ -84,10 +84,15 @@ git clone https://github.com/tu-usuario/zentauriqead.git
 cd zentauriqead
 ```
 
-Instala las dependencias:
+2. Instala las dependencias:
 
 ```bash
 npm install
+
+
+3. Ejecuta el proyecto:
+```bash
+npm run dev
 ```
 
 
