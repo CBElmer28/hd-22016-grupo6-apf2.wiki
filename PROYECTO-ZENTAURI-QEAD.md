@@ -80,6 +80,14 @@ husky_
 1. Clona el repositorio:
 
 ```bash
-git clone https://github.com/tu-usuario/AutoSmart.git
-cd AutoSmart
+git clone https://github.com/tu-usuario/zentauriqead.git
+cd zentauriqead
+```
+
+Instala las dependencias:
+
+```bash
+npm install
+```
+
 
